@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document Analyzer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>📄 Document Analyzer</h1>
+
+        <p class="subtitle">
+            Upload a PDF or paste text and get AI-powered analysis.
+        </p>
+
+        <!-- PDF Upload -->
+        <div class="card">
+
+            <label class="label">
+                Upload PDF
+            </label>
+
+            <input
+                type="file"
+                id="pdfFile"
+                accept=".pdf">
+
+        </div>
+
+        <div class="divider">
+            OR
+        </div>
+
+        <!-- Text Input -->
+        <div class="card">
+
+            <label class="label">
+                Paste Text
+            </label>
+
+            <textarea
+                id="textInput"
+                placeholder="Paste your document text here...">
+            </textarea>
+
+        </div>
+
+        <!-- Action Selection -->
+        <div class="card">
+
+            <label class="label">
+                Choose Action
+            </label>
+
+            <select id="action">
+
+                <option value="Analyze">
+                    Analyze Document
+                </option>
+
+                <option value="Extract">
+                    Extract Key Points
+                </option>
+
+                <option value="Rewrite">
+                    Rewrite Document
+                </option>
+
+                <option value="Summarize">
+                    Summarize
+                </option>
+
+            </select>
+
+        </div>
+
+        <!-- Buttons -->
+        <div class="button-group">
+
+            <button id="analyzeTextBtn">
+                Analyze Text
+            </button>
+
+            <button id="analyzePdfBtn">
+                Analyze PDF
+            </button>
+
+        </div>
+
+        <!-- Loading -->
+        <div id="loading">
+            Processing...
+        </div>
+
+        <!-- Result -->
+        <div class="result-card">
+
+            <h2>Result</h2>
+
+            <div id="result">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

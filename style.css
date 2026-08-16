@@ -1,0 +1,144 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f6f9;
+    min-height:100vh;
+    padding:30px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+}
+
+h1{
+    text-align:center;
+    margin-bottom:10px;
+    color:#333;
+}
+
+.subtitle{
+    text-align:center;
+    margin-bottom:25px;
+    color:#666;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:20px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.label{
+    display:block;
+    font-weight:bold;
+    margin-bottom:10px;
+    color:#333;
+}
+
+input[type="file"]{
+    width:100%;
+}
+
+textarea{
+    width:100%;
+    min-height:220px;
+    resize:vertical;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+select{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:15px;
+}
+
+.divider{
+    text-align:center;
+    margin:20px 0;
+    font-weight:bold;
+    color:#666;
+}
+
+.button-group{
+    display:flex;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.button-group button{
+    flex:1;
+}
+
+button{
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+#loading{
+    display:none;
+    text-align:center;
+    margin-bottom:20px;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+.result-card{
+    background:white;
+    border-radius:12px;
+    padding:20px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.result-card h2{
+    margin-bottom:15px;
+}
+
+#result{
+    min-height:250px;
+    white-space:pre-wrap;
+    line-height:1.6;
+    border:1px solid #ddd;
+    border-radius:8px;
+    padding:15px;
+    background:#fafafa;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+    body{
+        padding:15px;
+    }
+
+    .button-group{
+        flex-direction:column;
+    }
+
+    textarea{
+        min-height:180px;
+    }
+}
